@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050811"><title>DEORA ZONE | Ports, Emuladores e Tutoriais</title>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#050811" name="theme-color"/><title>DEORA ZONE | Ports, Emuladores e Tutoriais</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap');
 @property --hue { syntax:'<angle>'; initial-value:210deg; inherits:true; }
@@ -59,13 +60,92 @@ main{width:min(1180px,94%);margin:0 auto 44px}
 footer{text-align:center;border-top:1px solid #1b2b42;padding:22px 10px 30px;color:#8796aa;font-size:13px;background:#03060d}
 footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px;display:block}
 @media(max-width:760px){.hero{height:auto;min-height:480px;padding:45px 12px 65px;background-position:center}nav{margin-top:-2px;justify-content:center}nav a{padding:6px 8px;font-size:13px}.split{grid-template-columns:1fr}.news-preview{grid-template-columns:105px 1fr}.news-art{min-height:120px}.tab-toggle{font-size:18px;padding:14px 15px}.tab-content{padding:2px 13px 16px}}
+
+/* Layout fiel à composição DEORA ZONE */
+.hero{height:505px;min-height:505px;padding:28px 12px 30px;background-position:center 42%}
+.hero-inner{width:min(330px,92vw);padding:0 4px;margin-top:4px}
+.brand{display:flex;flex-direction:column;align-items:center;font-family:Impact,'Arial Black',Orbitron,sans-serif;font-style:italic;font-size:clamp(54px,7vw,72px);font-weight:1000;letter-spacing:-2px;line-height:.82;text-shadow:0 3px 0 #07101e,0 0 22px rgba(255,255,255,.28);transform:skew(-5deg)}
+.brand-top{display:block;color:#f5f7ff;font-size:.72em;letter-spacing:1px;font-style:normal;text-shadow:0 0 8px #dce9ff,0 3px 4px #000}
+.brand-bottom{display:block;font-size:1.35em;letter-spacing:-3px;background:linear-gradient(105deg,#00a9ff 5%,#2857ff 38%,#8b48ff 58%,#13e59a 95%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 4px 2px #020711)}
+.kicker{font-size:12px;letter-spacing:1.5px;margin:13px 0 12px}
+.hero p{font-size:15px;line-height:1.4;margin-bottom:12px}
+.hero-notice{max-width:310px;margin:17px auto 0;padding:10px 12px 10px 52px;font-size:12px;line-height:1.4;position:relative;min-height:92px}
+.hero-notice:before{content:'⚠';position:absolute;left:17px;top:25px;font-size:25px;color:#168cff}
+.hero-notice strong{font-size:12px;text-align:left;margin-bottom:5px}
+nav{width:min(930px,91%);margin:-2px auto 12px;min-height:54px;padding:7px 12px;gap:3px;justify-content:space-between}
+nav a{font-size:14px;padding:6px 9px;letter-spacing:.5px}
+.nav-logo{font-size:28px;font-style:italic;letter-spacing:-3px;color:#268cff}
+main{width:min(930px,91%);margin:0 auto 25px}
+#catalogos{margin-top:0}
+.tab{margin:6px 0;border-radius:9px;box-shadow:none}
+.tab-toggle{padding:10px 22px;font-size:20px;min-height:50px}
+.tab-content{padding:4px 18px 18px}
+.tab:nth-child(1),.tab:nth-child(2){--tab-color:#159cff}
+.tab:nth-child(3),.tab:nth-child(4){--tab-color:#a66aff}
+.tab:nth-child(5),.tab:nth-child(6){--tab-color:#45d7a4}
+.tab:nth-child(7){--tab-color:#268cff}
+.tab{border-color:color-mix(in srgb,var(--tab-color,var(--accent)) 60%,#14243b)}
+.tab .tab-toggle{color:var(--tab-color,var(--accent-soft))}
+.tab .tab-toggle:hover{background:color-mix(in srgb,var(--tab-color,var(--accent)) 8%,transparent)}
+.tab .tab-content{border-top-color:color-mix(in srgb,var(--tab-color,var(--accent)) 25%,transparent)}
+.split{grid-template-columns:minmax(0,.64fr) minmax(0,1fr);gap:13px;margin-top:15px}
+.panel{border-radius:8px}
+.panel-head{font-size:19px;padding:13px 18px}
+.panel:first-child .panel-head{color:#159cff}
+.panel:nth-child(2) .panel-head{color:#a66aff}
+.panel-body{padding:13px 16px}
+#tutoriais .panel-body>.muted:first-child{font-size:14px;margin-bottom:8px}
+#tutoriais .panel-body>.muted:nth-child(2),#tutoriais .panel-body>.links,#tutoriais .panel-body>h3{display:none}
+#tutoriais .grid{display:none}
+#tutoriais .article{margin-top:8px;padding:0;border:0;background:transparent}
+#tutoriais .article>h3{display:none}
+#tutoriais .step{position:relative;padding:7px 8px 7px 48px;margin:0 0 5px;border:1px solid #122a43;border-radius:7px;background:rgba(2,9,18,.7);min-height:48px}
+#tutoriais .step:before{counter-increment:step;content:counter(step);position:absolute;left:4px;top:5px;width:32px;height:32px;display:grid;place-items:center;border:2px solid #078cff;color:#159cff;font-family:Orbitron,sans-serif;font-size:18px;font-weight:800;clip-path:polygon(25% 0,75% 0,100% 25%,100% 75%,75% 100%,25% 100%,0 75%,0 25%)}
+#tutoriais .article{counter-reset:step}
+#tutoriais .step h3{font-size:14px;color:#8ccfff;margin:0 0 1px}
+#tutoriais .step p{font-size:12px;line-height:1.3;margin:0;color:#c4d0df}
+#tutoriais .warning{display:none}
+#tutoriais .article:after{content:'SAIBA MAIS     →';display:block;width:70%;margin:10px 0 0 auto;padding:8px 12px;text-align:center;border:1px solid #12375a;border-radius:7px;color:#55bdff;font-weight:700;background:rgba(0,90,160,.12);font-size:13px}
+.news-preview{grid-template-columns:38% 1fr;gap:15px}
+.news-art{min-height:170px;font-size:24px;font-style:italic;font-weight:900;background:radial-gradient(circle at 60% 40%,#101c29,#020409 68%);color:#f4f4f4;line-height:1.1}
+.news-art:after{content:'★';color:#ffd900;font-size:27px;position:absolute;transform:translate(35px,-20px)}
+.news-preview h3{font-size:16px}
+.news-preview p{font-size:14px}
+.news-details{margin-top:12px;border:1px solid #26194a;border-radius:7px;padding:8px 12px;background:rgba(36,12,74,.2)}
+.news-details summary{text-align:center;list-style:none;color:#c49aff;font-size:14px}
+.news-details summary::-webkit-details-marker{display:none}
+.site-footer{width:min(930px,91%);margin:0 auto;display:grid;grid-template-columns:1fr 2fr 1fr;align-items:center;gap:10px;padding:10px 0 20px;border-top:1px solid #14243b;background:transparent;text-align:center}
+.footer-social{display:flex;gap:12px}
+.footer-social a,.back-top{width:48px;height:48px;border:1px solid #1b2b42;border-radius:8px;display:grid;place-items:center;color:#8197cf;text-decoration:none;font-size:22px;background:#050a13}
+.footer-center{font-size:13px;color:#b5c3d8}
+.footer-logo{display:block;font-family:Impact,'Arial Black',sans-serif;font-size:40px;font-style:italic;line-height:1;color:#456dff;text-shadow:0 0 15px #264cff}
+.back-top{justify-self:end;font-size:26px}
+@media(max-width:760px){
+ .hero{height:auto;min-height:490px;padding:40px 12px 55px}
+ nav{width:94%;justify-content:center;gap:2px}
+ nav a{font-size:12px;padding:6px}
+ main,.site-footer{width:94%}
+ .split{grid-template-columns:1fr}
+ .news-preview{grid-template-columns:105px 1fr}
+ .news-art{min-height:120px}
+ .site-footer{grid-template-columns:1fr;justify-items:center}
+ .footer-social{justify-content:center}
+ .back-top{display:none}
+}
+
+.brand .brand-top{display:block;color:#f5f7ff;font-size:.72em;letter-spacing:1px;font-style:normal;text-shadow:0 0 8px #dce9ff,0 3px 4px #000}
+.brand .brand-bottom{display:block;font-size:1.35em;letter-spacing:-3px;background:linear-gradient(105deg,#00a9ff 5%,#2857ff 38%,#8b48ff 58%,#13e59a 95%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 4px 2px #020711)}
+.news-meta{margin-top:12px;display:grid;gap:4px;color:#b7c7dc;font-size:13px}
+.news-meta p{margin:0;font-size:13px}
+.news-cta{display:block;margin:13px 0 0 auto;width:100%;text-align:center;padding:8px 10px;border-radius:7px;border:1px solid #39236b;background:rgba(65,28,130,.25);color:#c59bff;text-decoration:none;font-weight:700;font-size:13px}
+.news-details{display:none}
 </style></head>
 <body>
-<section class="hero" id="inicio"><div class="hero-inner"><div class="brand">DEORA <span>ZONE</span></div><div class="kicker">PORTS • EMULADORES • TUTORIAIS • NOTÍCIAS</div><p>Seu ponto de acesso para jogos nativos (ports), emuladores e muito mais para PC, Android e iOS.</p><div class="hero-notice"><strong>⚠ AVISO IMPORTANTE</strong>O DEORA ZONE não hospeda ROMs, BIOS ou quaisquer arquivos de jogos. A obtenção desses arquivos é de inteira responsabilidade do usuário. Respeite os direitos autorais e as leis do seu país.</div></div></section>
+<section class="hero" id="inicio"><div class="hero-inner"><div class="brand"><span class="brand-top">DEORA</span><span class="brand-bottom">ZONE</span></div><div class="kicker">PORTS • EMULADORES • TUTORIAIS • NOTÍCIAS</div><p>Seu ponto de acesso para jogos nativos (ports), emuladores e muito mais para PC, Android e iOS.</p><div class="hero-notice"><strong>⚠ AVISO IMPORTANTE</strong>O DEORA ZONE não hospeda ROMs, BIOS ou quaisquer arquivos de jogos. A obtenção desses arquivos é de inteira responsabilidade do usuário. Respeite os direitos autorais e as leis do seu país.</div></div></section>
 <nav><a class="nav-logo" href="#inicio">DZ</a><a href="#inicio">⌂ INÍCIO</a><a href="#pc">▣ PC</a><a href="#android">♟ ANDROID</a><a href="#ios">● iOS</a><a href="#tutoriais">♧ TUTORIAIS</a><a href="#noticias">▤ NOTÍCIAS</a><a href="#sobre">ⓘ SOBRE</a></nav>
 <main>
-<section id="catalogos"><h2 class="section-title">CATÁLOGOS DE JOGOS</h2><p class="intro">Abra uma categoria para explorar os projetos disponíveis em cada plataforma.</p>
-<div class="tab" id="pc"><button class="tab-toggle" aria-expanded="false" aria-controls="ports-pc-content"><span>▣ &nbsp; PORTS NATIVOS PARA PC</span><span class="arrow">⌄</span></button><div class="tab-content" id="ports-pc-content" hidden>
+<section id="catalogos">
+<div class="tab" id="pc"><button aria-controls="ports-pc-content" aria-expanded="false" class="tab-toggle"><span>▣   PORTS NATIVOS PARA PC</span><span class="arrow">⌄</span></button><div class="tab-content" hidden="" id="ports-pc-content">
 <h3 class="subheading">PORTS E ENGINES <span class="blue">PARA PC</span></h3>
 <p class="muted">Projetos que adaptam ou recriam engines de jogos clássicos para rodar nativamente no computador. Alguns precisam dos arquivos originais do jogo.</p>
 <div class="grid">
@@ -79,7 +159,7 @@ footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px
 <article class="card"><div class="cover play"><span>👾</span></div><div class="card-body"><span class="tag">PC • Engine / FPS</span><h3>GZDoom</h3><p>Source port avançado da engine Doom, com suporte a recursos modernos e mods.</p><div class="links"><a href="https://zdoom.org/" rel="noopener noreferrer" target="_blank">Site oficial</a><a href="https://zdoom.org/downloads" rel="noopener noreferrer" target="_blank">Downloads</a></div></div></article>
 </div>
 </div></div>
-<div class="tab" id="pc"><button class="tab-toggle" aria-expanded="false" aria-controls="emulators-pc-content"><span>▣ &nbsp; EMULADORES PARA PC</span><span class="arrow">⌄</span></button><div class="tab-content" id="emulators-pc-content" hidden><h3 class="subheading" style="margin-top:30px">EMULADORES <span class="blue">PARA PC</span></h3>
+<div class="tab" id="pc-emuladores"><button aria-controls="emulators-pc-content" aria-expanded="false" class="tab-toggle"><span>▣   EMULADORES PARA PC</span><span class="arrow">⌄</span></button><div class="tab-content" hidden="" id="emulators-pc-content"><h3 class="subheading" style="margin-top:30px">EMULADORES <span class="blue">PARA PC</span></h3>
 <div class="grid">
 <article class="card"><div class="cover pc"><span>🎮</span></div><div class="card-body"><span class="tag">PC • Catálogo</span><h3>OptiJuegos</h3><p>Confira jogos e conteúdos para computador no site OptiJuegos.</p><div class="links"><a href="https://optijuegos.net" rel="noopener noreferrer" target="_blank">Acessar OptiJuegos</a></div></div></article>
 <article class="card"><div class="cover ps2"><span>💿</span></div><div class="card-body"><span class="tag">PC • PlayStation 2</span><h3>PCSX2</h3><p>Emulador de PlayStation 2 para Windows, Linux e macOS.</p><div class="links"><a href="https://pcsx2.net/" rel="noopener noreferrer" target="_blank">Site oficial</a><a href="https://pcsx2.net/downloads/" rel="noopener noreferrer" target="_blank">Downloads</a></div></div></article>
@@ -93,9 +173,8 @@ footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px
 <article class="card"><div class="cover play"><span>🧩</span></div><div class="card-body"><span class="tag">PC • Dreamcast</span><h3>Flycast</h3><p>Emulador de Dreamcast e outras plataformas compatíveis.</p><div class="links"><a href="https://github.com/flyinghead/flycast" rel="noopener noreferrer" target="_blank">Projeto oficial</a><a href="https://github.com/flyinghead/flycast/releases" rel="noopener noreferrer" target="_blank">Versões</a></div></div></article>
 <article class="card"><div class="cover ps2"><span>💿</span></div><div class="card-body"><span class="tag">PC • PlayStation 2</span><h3>Play!</h3><p>Emulador de PlayStation 2 com suporte a várias plataformas. A compatibilidade ainda varia por jogo.</p><div class="links"><a href="https://purei.org/" rel="noopener noreferrer" target="_blank">Site oficial</a><a href="https://github.com/jpd002/Play-" rel="noopener noreferrer" target="_blank">GitHub</a></div></div></article>
 </div>
-
 </div></div>
-<div class="tab" id="android"><button class="tab-toggle" aria-expanded="false" aria-controls="android-ports-content"><span>♟ &nbsp; PORTS NATIVOS PARA ANDROID</span><span class="arrow">⌄</span></button><div class="tab-content" id="android-ports-content" hidden>
+<div class="tab" id="android"><button aria-controls="android-ports-content" aria-expanded="false" class="tab-toggle"><span>♟   PORTS NATIVOS PARA ANDROID</span><span class="arrow">⌄</span></button><div class="tab-content" hidden="" id="android-ports-content">
 <p class="muted">Ports e engines que executam versões adaptadas de jogos no Android. Alguns exigem arquivos originais do jogo, que não acompanham o aplicativo.</p>
 <div class="grid">
 <article class="card"><div class="cover quake"><span>⚔️</span></div><div class="card-body"><span class="tag">Android • Engine / Port</span><h3>Xash3D FWGS</h3><p>Engine compatível com jogos baseados em GoldSrc, incluindo Half-Life. É necessário fornecer os arquivos do jogo original.</p><div class="links"><a href="https://github.com/FWGS/xash3d-fwgs" rel="noopener noreferrer" target="_blank">Projeto oficial</a><a href="https://github.com/FWGS/xash3d-fwgs/releases" rel="noopener noreferrer" target="_blank">Versões</a></div></div></article>
@@ -106,7 +185,7 @@ footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px
 <article class="card"><div class="cover quake"><span>💀</span></div><div class="card-body"><span class="tag">Android • Doom / motores clássicos</span><h3>Delta Touch</h3><p>Aplicativo da Open Touch Gaming com vários ports de engines clássicas, incluindo motores de Doom. Consulte os jogos e dados exigidos.</p><div class="links"><a href="https://opentouchgaming.com/delta-touch/" rel="noopener noreferrer" target="_blank">Site oficial</a></div></div></article>
 </div>
 </div></div>
-<div class="tab"><button class="tab-toggle" aria-expanded="false" aria-controls="android-emulators-content"><span>♟ &nbsp; EMULADORES PARA ANDROID</span><span class="arrow">⌄</span></button><div class="tab-content" id="android-emulators-content" hidden>
+<div class="tab"><button aria-controls="android-emulators-content" aria-expanded="false" class="tab-toggle"><span>♟   EMULADORES PARA ANDROID</span><span class="arrow">⌄</span></button><div class="tab-content" hidden="" id="android-emulators-content">
 <p class="muted">Emuladores para Android. Confira os requisitos de cada projeto e baixe somente pelos canais oficiais.</p>
 <div class="grid">
 <article class="card"><div class="cover quake"><span>🎮</span></div><div class="card-body"><span class="tag">Android • PSP</span><h3>PPSSPP</h3><p>Emulador de PlayStation Portable com versão para Android.</p><div class="links"><a href="https://www.ppsspp.org/" rel="noopener noreferrer" target="_blank">Site oficial</a><a href="https://www.ppsspp.org/download/" rel="noopener noreferrer" target="_blank">Downloads</a></div></div></article>
@@ -117,7 +196,7 @@ footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px
 <article class="card"><div class="cover switch"><span>🎯</span></div><div class="card-body"><span class="tag">Android • Nintendo 3DS</span><h3>Azahar</h3><p>Emulador de Nintendo 3DS para Android e computadores. Consulte a documentação oficial.</p><div class="links"><a href="https://azahar-emu.org/" rel="noopener noreferrer" target="_blank">Site oficial</a><a href="https://github.com/azahar-emu/azahar" rel="noopener noreferrer" target="_blank">GitHub</a></div></div></article>
 </div>
 </div></div>
-<div class="tab" id="ios"><button class="tab-toggle" aria-expanded="false" aria-controls="ios-ports-content"><span>● &nbsp; PORTS NATIVOS PARA iOS</span><span class="arrow">⌄</span></button><div class="tab-content" id="ios-ports-content" hidden>
+<div class="tab" id="ios"><button aria-controls="ios-ports-content" aria-expanded="false" class="tab-toggle"><span>●   PORTS NATIVOS PARA iOS</span><span class="arrow">⌄</span></button><div class="tab-content" hidden="" id="ios-ports-content">
 <p class="muted">Projetos que permitem executar ou adaptar jogos no iPhone e iPad. A compatibilidade varia conforme o aparelho e a versão do iOS.</p>
 <div class="grid">
 <article class="card">
@@ -143,9 +222,9 @@ footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px
 </article>
 <article class="card"><div class="cover quake"><span>🔥</span></div><div class="card-body"><span class="tag">iOS • Diablo / Hellfire</span><h3>DevilutionX</h3><p>Projeto de código aberto que permite jogar Diablo e Hellfire em dispositivos Apple. É necessário fornecer os dados do jogo.</p><div class="links"><a href="https://github.com/diasurgical/devilutionX" rel="noopener noreferrer" target="_blank">Projeto oficial</a><a href="https://github.com/diasurgical/devilutionX/releases" rel="noopener noreferrer" target="_blank">Versões</a></div></div></article>
 <article class="card"><div class="cover pc"><span>☢️</span></div><div class="card-body"><span class="tag">iOS • RPG clássico</span><h3>Fallout Community Edition</h3><p>Reimplementação do Fallout original para iOS. Requer os arquivos de dados do jogo; eles não vêm incluídos.</p><div class="links"><a href="https://github.com/alexbatalov/fallout1-ce" rel="noopener noreferrer" target="_blank">Projeto oficial</a><a href="https://github.com/alexbatalov/fallout1-ce/releases" rel="noopener noreferrer" target="_blank">Versões</a></div></div></article>
-</div>
+<article class="card"><div class="cover" style="background:linear-gradient(100deg,#0875b9,#0a1322)"><span>📱</span></div><div class="card-body"><span class="tag">iOS • Catálogo externo</span><h3>IPAOMTK</h3><p>Catálogo externo de arquivos IPA para iPhone. Confira a compatibilidade e tenha cuidado com arquivos de terceiros.</p><div class="links"><a href="https://ipaomtk.com" rel="noopener noreferrer" target="_blank">ACESSAR IPAOMTK ↗</a></div></div></article></div>
 </div></div>
-<div class="tab"><button class="tab-toggle" aria-expanded="false" aria-controls="emuladores-content"><span>● &nbsp; EMULADORES PARA iOS</span><span class="arrow">⌄</span></button><div class="tab-content" id="emuladores-content" hidden>
+<div class="tab"><button aria-controls="emuladores-content" aria-expanded="false" class="tab-toggle"><span>●   EMULADORES PARA iOS</span><span class="arrow">⌄</span></button><div class="tab-content" hidden="" id="emuladores-content">
 <p class="muted">Emuladores são programas que reproduzem o funcionamento de outro sistema. Use cópias de jogos e arquivos de sistema que você tenha direito de utilizar.</p>
 <div class="grid">
 <article class="card">
@@ -164,10 +243,7 @@ footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px
 <article class="card"><div class="cover pc"><span>🧩</span></div><div class="card-body"><span class="tag">iOS • Multissistema</span><h3>RetroArch</h3><p>Frontend de emulação para vários sistemas. Disponível na App Store e também com opções oficiais de instalação.</p><div class="links"><a href="https://www.retroarch.com/" rel="noopener noreferrer" target="_blank">Site oficial</a><a href="https://docs.libretro.com/guides/install-ios/" rel="noopener noreferrer" target="_blank">Guia iOS</a></div></div></article>
 </div>
 </div></div>
-<div class="tab"><button class="tab-toggle" aria-expanded="false" aria-controls="ipa-iphone-content"><span>● &nbsp; IPA PARA IPHONE</span><span class="arrow">⌄</span></button><div class="tab-content" id="ipa-iphone-content" hidden>
-<div class="grid"><article class="card"><div class="cover pc"><span>📱</span></div><div class="card-body"><span class="tag">iOS • Catálogo externo</span><h3>IPAOMTK</h3><p>Site externo com catálogo de arquivos IPA para iPhone. Confira a compatibilidade com seu modelo e versão do iOS antes de instalar. O DEORA ZONE não hospeda nem verifica os arquivos disponibilizados por terceiros.</p><div class="links"><a href="https://ipaomtk.com" rel="noopener noreferrer" target="_blank">ACESSAR IPAOMTK ↗</a></div><p class="muted" style="margin-top:12px;font-size:13px">Atenção: instale somente aplicativos de fontes em que você confia e evite fornecer sua conta Apple, senha ou códigos de verificação a terceiros.</p></div></article></div>
-</div></div>
-<div class="tab"><button class="tab-toggle" aria-expanded="false" aria-controls="experimental-content"><span>♧ &nbsp; PROJETOS EXPERIMENTAIS</span><span class="arrow">⌄</span></button><div class="tab-content" id="experimental-content" hidden>
+<div class="tab"><button aria-controls="experimental-content" aria-expanded="false" class="tab-toggle"><span>♧   PROJETOS EXPERIMENTAIS</span><span class="arrow">⌄</span></button><div class="tab-content" hidden="" id="experimental-content">
 <div class="grid">
 <article class="card">
 <div class="cover switch"><span>🎲</span></div>
@@ -185,7 +261,7 @@ footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px
 </div></div>
 </section>
 <div class="split">
-<section id="tutoriais" class="panel"><h2 class="panel-head">♧ &nbsp; TUTORIAL iLOADER</h2><div class="panel-body"><p class="muted">Como instalar arquivos IPA no seu iPhone usando o iLoader.</p>
+<section class="panel" id="tutoriais"><h2 class="panel-head">♧   TUTORIAL iLOADER</h2><div class="panel-body"><p class="muted">Como instalar arquivos IPA no seu iPhone usando o iLoader.</p>
 <p class="muted">O iLoader é uma ferramenta para computador que permite instalar aplicativos IPA no iPhone usando uma conexão USB.</p>
 <div class="links"><a href="https://iloader.app/" rel="noopener noreferrer" target="_blank">BAIXAR iLOADER OFICIAL</a></div>
 <h3 style="margin:24px 0 12px">O que você vai precisar</h3>
@@ -209,7 +285,7 @@ footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px
 </div>
 <p class="muted" style="font-size:12px;margin-top:16px">Tutorial informativo do DEORA ZONE. O iLoader é um projeto independente.</p>
 </div></section>
-<section id="noticias" class="panel"><h2 class="panel-head">☆ &nbsp; ÚLTIMAS NOTÍCIAS</h2><div class="panel-body"><div class="news-preview"><div class="news-art">FIVE<br>STAR<br>PORT</div><div><h3>Five Star Port: comunicado oficial</h3><p class="muted">O projeto foi descontinuado após uma notificação da Take-Two. O desenvolvedor confirmou que o site, o aplicativo e os downloads oficiais foram encerrados.</p><p class="muted" style="margin-top:9px">Status: descontinuado • Plataforma: iOS</p></div></div><details class="news-details"><summary>LER NOTÍCIA COMPLETA　↗</summary>
+<section class="panel" id="noticias"><h2 class="panel-head">☆   ÚLTIMAS NOTÍCIAS</h2><div class="panel-body"><div class="news-preview"><div class="news-art">FIVE<br/>STAR<br/>PORT</div><div><h3>Five Star Port: comunicado oficial</h3><p class="muted">O projeto foi descontinuado após uma notificação da Take-Two. O desenvolvedor confirmou que o site, o aplicativo e os downloads oficiais foram encerrados.</p><div class="news-meta"><p>♧  Status: Alpha</p><p>♜  Plataforma: Android</p><p>♧  Desenvolvedor: FFive Development</p><p>♧  Download: Em breve no site oficial</p></div><a class="news-cta" href="#noticias">LER NOTÍCIA COMPLETA  ↗</a></div></div><details class="news-details"><summary>LER NOTÍCIA COMPLETA　↗</summary>
 <article class="article">
 <span class="tag">iOS • GTA V • COMUNICADO OFICIAL</span>
 <h2 style="margin:10px 0">Five Star Port é descontinuado após notificação da Take-Two</h2>
@@ -247,7 +323,7 @@ footer strong{font-family:Orbitron,sans-serif;color:var(--accent);font-size:22px
 </details></div></section>
 </div>
 </main>
-<footer id="sobre"><strong>DZ</strong>© 2026 DEORA ZONE. Todos os direitos reservados.<br>Feito com ♥ para a comunidade gamer.</footer>
+<footer class="site-footer" id="sobre"><div class="footer-social"><a aria-label="Rede social" href="#sobre">◉</a><a aria-label="Rede social" href="#sobre">▶</a><a aria-label="Rede social" href="#sobre">⌘</a></div><div class="footer-center"><strong class="footer-logo">DZ</strong><p>© 2024 DEORA ZONE. Todos os direitos reservados.</p><p>Feito com 💙 por Deora</p></div><a aria-label="Voltar ao topo" class="back-top" href="#inicio">⌃</a></footer>
 <script>
 document.querySelectorAll('.tab-toggle').forEach(button=>{button.addEventListener('click',()=>{const panel=document.getElementById(button.getAttribute('aria-controls'));const open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));panel.hidden=open;})});
 </script></body></html>
