@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEORA ZONE</title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+background: #090909;
+color: #fff;
+font-family: Arial, sans-serif;
+}
+
+header {
+background: #111;
+border-bottom: 1px solid #292929;
+padding: 20px 7%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 18px;
+}
+
+.logo {
+font-size: 25px;
+font-weight: 900;
+}
+
+.logo span, .red {
+color: #ed1c24;
+}
+
+nav {
+display: flex;
+gap: 22px;
+flex-wrap: wrap;
+}
+
+nav a {
+color: #ddd;
+text-decoration: none;
+font-size: 14px;
+}
+
+nav a:hover {
+color: #ed1c24;
+}
+
+.hero {
+padding: 85px 8%;
+background: linear-gradient(110deg, #350909, #090909 75%);
+}
+
+.hero small {
+color: #ed1c24;
+letter-spacing: 3px;
+font-weight: bold;
+}
+
+.hero h1 {
+font-size: clamp(38px, 7vw, 65px);
+margin: 20px 0;
+}
+
+.hero p {
+color: #bbb;
+max-width: 550px;
+line-height: 1.7;
+}
+
+.hero a {
+display: inline-block;
+margin-top: 25px;
+background: #ed1c24;
+color: white;
+padding: 14px 24px;
+border-radius: 5px;
+text-decoration: none;
+font-weight: bold;
+}
+
+section {
+padding: 55px 7%;
+}
+
+.section-title {
+font-size: 28px;
+margin-bottom: 12px;
+}
+
+.subtitle {
+color: #999;
+margin-bottom: 28px;
+line-height: 1.6;
+}
+
+.systems {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+margin-bottom: 30px;
+}
+
+.systems button {
+background: #191919;
+border: 1px solid #333;
+color: white;
+padding: 13px 22px;
+border-radius: 6px;
+cursor: pointer;
+font-weight: bold;
+}
+
+.systems button:hover,
+.systems button.active {
+background: #ed1c24;
+border-color: #ed1c24;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+gap: 20px;
+}
+
+.card {
+background: #151515;
+border: 1px solid #292929;
+border-radius: 8px;
+overflow: hidden;
+transition: .2s;
+}
+
+.card:hover {
+transform: translateY(-4px);
+border-color: #ed1c24;
+}
+
+.card-image {
+height: 145px;
+background: linear-gradient(135deg, #350909, #171717);
+display: grid;
+place-items: center;
+font-size: 42px;
+}
+
+.card-content {
+padding: 20px;
+}
+
+.tag {
+color: #ed1c24;
+font-size: 11px;
+font-weight: bold;
+text-transform: uppercase;
+}
+
+.card h3 {
+margin: 10px 0;
+}
+
+.card p {
+color: #aaa;
+font-size: 14px;
+line-height: 1.6;
+}
+
+.card a {
+display: inline-block;
+margin-top: 17px;
+background: #292929;
+color: white;
+padding: 10px 15px;
+border-radius: 4px;
+text-decoration: none;
+font-size: 13px;
+}
+
+.card a:hover {
+background: #ed1c24;
+}
+
+.empty {
+display: none;
+color: #999;
+padding: 20px 0;
+}
+
+footer {
+padding: 30px 7%;
+text-align: center;
+color: #777;
+font-size: 13px;
+border-top: 1px solid #292929;
+}
+
+@media(max-width: 600px) {
+header {
+padding: 18px 5%;
+}
+
+nav {
+gap: 14px;
+}
+
+.hero {
+padding: 65px 6%;
+}
+
+section {
+padding: 42px 6%;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">DEORA <span>ZONE</span></div>
+
+<nav>
+<a href="#inicio">Início</a>
+<a href="#jogos">Jogos</a>
+<a href="#ports">Ports</a>
+<a href="#tutoriais">Tutoriais</a>
+<a href="#noticias">Notícias</a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+<small>GAMES • PORTS • TECNOLOGIA</small>
+
+<h1>EXPLORE O <span class="red">DEORA ZONE</span></h1>
+
+<p>
+Descubra jogos, explore ports para diferentes dispositivos
+e acompanhe tutoriais e novidades do mundo gamer.
+</p>
+
+<a href="#jogos">EXPLORAR JOGOS</a>
+</section>
+
+<section id="jogos">
+<h2 class="section-title">
+JOGOS <span class="red">POR SISTEMA</span>
+</h2>
+
+<p class="subtitle">
+Primeiro escolha seu dispositivo para encontrar jogos compatíveis.
+</p>
+
+<div class="systems">
+<button class="active" data-system="todos">Todos</button>
+<button data-system="pc">PC</button>
+<button data-system="ios">iOS</button>
+<button data-system="android">Android</button>
+</div>
+
+<div class="grid" id="games">
+
+<article class="card" data-system="pc">
+<div class="card-image">🖥️</div>
+<div class="card-content">
+<span class="tag">PC</span>
+<h3>Jogos para computador</h3>
+<p>Jogos e novidades para computadores.</p>
+<a href="#noticias">Ver conteúdo</a>
+</div>
+</article>
+
+<article class="card" data-system="ios">
+<div class="card-image">📱</div>
+<div class="card-content">
+<span class="tag">iOS</span>
+<h3>Jogos para iPhone</h3>
+<p>Jogos e projetos para dispositivos Apple.</p>
+<a href="#ports">Ver conteúdo</a>
+</div>
+</article>
+
+<article class="card" data-system="android">
+<div class="card-image">🤖</div>
+<div class="card-content">
+<span class="tag">Android</span>
+<h3>Jogos para Android</h3>
+<p>Jogos e novidades para celulares Android.</p>
+<a href="#ports">Ver conteúdo</a>
+</div>
+</article>
+
+</div>
+
+<p class="empty" id="empty">Nenhum jogo encontrado nesta categoria.</p>
+</section>
+
+<section id="ports">
+<h2 class="section-title">
+GAME <span class="red">PORTS</span>
+</h2>
+
+<p class="subtitle">
+Projetos e versões de jogos para diferentes plataformas.
+</p>
+
+<div class="grid">
+<article class="card">
+<div class="card-image">🎮</div>
+<div class="card-content">
+<span class="tag">Ports</span>
+<h3>Em breve</h3>
+<p>Novos ports serão adicionados aqui.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section id="tutoriais">
+<h2 class="section-title">
+<span class="red">TUTORIAIS</span>
+</h2>
+
+<p class="subtitle">
+Guias, configurações e dicas para aproveitar seus jogos.
+</p>
+
+<div class="grid">
+<article class="card">
+<div class="card-image">⚙️</div>
+<div class="card-content">
+<span class="tag">Tutoriais</span>
+<h3>Em breve</h3>
+<p>Novos tutoriais serão publicados aqui.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section id="noticias">
+<h2 class="section-title">
+<span class="red">NOTÍCIAS</span>
+</h2>
+
+<p class="subtitle">
+Fique por dentro das novidades do universo gamer.
+</p>
+
+<div class="grid">
+<article class="card">
+<div class="card-image">📰</div>
+<div class="card-content">
+<span class="tag">Notícias</span>
+<h3>Em breve</h3>
+<p>As últimas novidades estarão aqui.</p>
+</div>
+</article>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 <span class="red">DEORA ZONE</span></p>
+<p>Games, tecnologia e informação.</p>
+</footer>
+
+<script>
+const buttons = document.querySelectorAll(".systems button");
+const cards = document.querySelectorAll("#games .card");
+const empty = document.getElementById("empty");
+
+buttons.forEach(button => {
+button.addEventListener("click", () => {
+buttons.forEach(item => item.classList.remove("active"));
+button.classList.add("active");
+
+const selected = button.dataset.system;
+let visible = 0;
+
+cards.forEach(card => {
+const matches =
+selected === "todos" ||
+card.dataset.system === selected;
+
+card.style.display = matches ? "" : "none";
+
+if (matches) visible++;
+});
+
+empty.style.display = visible ? "none" : "block";
+});
+});
+</script>
+
+</body>
+</html>
+
